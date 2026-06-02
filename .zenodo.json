@@ -1,6 +1,6 @@
 {
   "title": "Dupor2023-bn: ballpark study of Dupor et al. (2023)",
-  "description": "Course project (JHU AS.180.606) by Nathan Robino studying Dupor, Karabarbounis, Kudlyak & Saif Mehkari (2023), 'Regional Consumption Responses and the Aggregate Fiscal Multiplier' (Review of Economic Studies 90(6):2982-3021). Contains a ballpark entry (literature and model-summary notebooks) and a partial-equilibrium household Bellman-problem exercise. This repository does NOT numerically reproduce the paper's results; its reproduction scaffolding is inherited from the econ-ark/HAFiscal template.",
+  "description": "Course project (JHU AS.180.606) by Nathan Robino studying Dupor, Karabarbounis, Kudlyak & Saif Mehkari (2023), 'Regional Consumption Responses and the Aggregate Fiscal Multiplier' (Review of Economic Studies 90(6):2982-3021). Contains a ballpark entry (literature and model-summary notebooks) and a partial-equilibrium household Bellman-problem exercise. This repository is a ballpark study and does NOT numerically reproduce the paper's results.",
   "license": "Apache-2.0",
   "creators": [
     {
