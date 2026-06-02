@@ -1,12 +1,8 @@
 ---
 # Metadata for the Dupor2023-bn course project.
-#
-# NOTE: This repository is a ballpark study, not a REMARK. It does not provide a
-# reproduction of the paper, and the inherited HAFiscal reproduction scaffolding
-# has been removed. No REMARK tier is claimed. See REMARK-TIER-EVALUATION.md.
+# This is a ballpark study, not a REMARK reproduction; no tier is claimed.
 remark-name: Dupor2023-bn
 github_repo_url: https://github.com/nathanrobino/Dupor2023-bn
-# tier:  (none — this is a ballpark study, not a reproduction)
 notebooks:
   - ballpark-notebooks/Dupor2023-bn_intro.ipynb
   - ballpark-notebooks/Dupor2023-bn_summary.ipynb
@@ -32,6 +28,5 @@ and the Aggregate Fiscal Multiplier,"* *Review of Economic Studies*
 90(6):2982–3021.
 
 It contains a **ballpark entry** (`ballpark-notebooks/`) and a **household
-Bellman-problem exercise** (`matsya-exercise/`). It does **not** numerically
-reproduce the paper. The inherited econ-ark/HAFiscal reproduction scaffolding
-has been removed; see `REMARK-TIER-EVALUATION.md`.
+Bellman-problem exercise** (`matsya-exercise/`). It is a ballpark study, not a
+numerical reproduction of the paper.

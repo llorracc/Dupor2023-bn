@@ -26,19 +26,11 @@ Keynesian model with heterogeneous agents and incomplete markets.
   explicit stage decomposition (SolvingMicroDSOPs style), derived from the
   paper's Section 4 (`household-bellman-problem.md`, `HouseholdChoice.yaml`).
 
-## Scope and status
+## Scope
 
-This is a **ballpark study**, not a numerical reproduction: it summarizes and
-analyzes the paper and works through a household sub-problem, but does not
-recompute the paper's quantitative results.
-
-The repository was originally scaffolded from the **econ-ark/HAFiscal**
-template, which left a large amount of HAFiscal-specific material here
-(reproduction scripts, LaTeX infrastructure, Docker/CI config, and metadata)
-that did not pertain to this paper. **That inherited material has been removed**
-so the repository contains only this project's own content. See
-`REMARK-TIER-EVALUATION.md` for the assessment against the econ-ark/REMARK tier
-standard and what becoming a genuine REMARK would require.
+This is a **ballpark study**: it summarizes and analyzes the paper and works
+through a household sub-problem. It is not a numerical reproduction of the
+paper's quantitative results.
 
 ## Viewing the ballpark notebooks
 

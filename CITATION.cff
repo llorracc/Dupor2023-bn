@@ -1,10 +1,6 @@
-# CITATION.cff for the Dupor2023-bn course project (ballpark entry).
-#
-# NOTE: This repository is a student project studying the paper cited under
-# `references` below; it is NOT that paper's own replication package. Earlier
-# versions of this file were copied verbatim from econ-ark/HAFiscal and
-# misattributed this repository (to Carroll et al., with HAFiscal's Zenodo
-# DOI). That has been corrected. No DOI or release version is claimed yet.
+# CITATION.cff for the Dupor2023-bn course project (ballpark study).
+# This repository studies the paper cited under `references`; it is not that
+# paper's own replication package.
 cff-version: 1.2.0
 title: "Dupor2023-bn: ballpark study of Dupor et al. (2023)"
 message: >-
@@ -21,8 +17,8 @@ abstract: >-
   Dupor, Karabarbounis, Kudlyak & Saif Mehkari (2023), "Regional Consumption
   Responses and the Aggregate Fiscal Multiplier." Contains a ballpark entry
   (literature and model-summary notebooks) and a partial-equilibrium household
-  Bellman-problem exercise. It does not numerically reproduce the paper's
-  quantitative results.
+  Bellman-problem exercise. It is a ballpark study, not a numerical reproduction
+  of the paper's quantitative results.
 keywords:
   - regional consumption
   - aggregate fiscal multiplier
@@ -30,7 +26,6 @@ keywords:
   - incomplete markets
   - fiscal policy
   - ballpark
-  - REMARK
 license: Apache-2.0
 references:
   - type: article
