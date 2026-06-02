@@ -15,8 +15,6 @@ Keynesian model with heterogeneous agents and incomplete markets.
 
 ## What's in this repository
 
-**The author's actual work:**
-
 - **`ballpark-notebooks/`** — a "ballpark entry" on the paper:
   - `Dupor2023-bn_intro.ipynb` — overview
   - `Dupor2023-bn_summary.ipynb` — model / results summary
@@ -28,24 +26,19 @@ Keynesian model with heterogeneous agents and incomplete markets.
   explicit stage decomposition (SolvingMicroDSOPs style), derived from the
   paper's Section 4 (`household-bellman-problem.md`, `HouseholdChoice.yaml`).
 
-## Important: this is not (yet) a numerical reproduction
+## Scope and status
 
-This repository was scaffolded from the **econ-ark/HAFiscal** template. As a
-result, much of the machinery here — `reproduce.sh` (its header literally reads
-"HAFiscal Reproduction Script"), `Dockerfile`, the `reproduce/` tree, `@local/`,
-`@resources/`, `pyproject.toml`, and others — belongs to the HAFiscal project,
-**not** to this paper, and has not been adapted. Consequently:
+This is a **ballpark study**, not a numerical reproduction: it summarizes and
+analyzes the paper and works through a household sub-problem, but does not
+recompute the paper's quantitative results.
 
-- There is **no reproduction of Dupor et al.'s numerical results** here.
-- `reproduce.sh` will **not** run as shipped: it expects a `Code/` tree that is
-  not present in this repository.
-- Earlier versions of `CITATION.cff`, `REMARK.md`, `codemeta.json`, and
-  `.zenodo.json` were copied verbatim from HAFiscal and misattributed this
-  repository to Carroll et al. with HAFiscal's Zenodo DOI; they have been
-  corrected to describe this project honestly.
-
-See **`REMARK-TIER-EVALUATION.md`** for a full assessment against the
-econ-ark/REMARK tier standard (current status: below Tier 1).
+The repository was originally scaffolded from the **econ-ark/HAFiscal**
+template, which left a large amount of HAFiscal-specific material here
+(reproduction scripts, LaTeX infrastructure, Docker/CI config, and metadata)
+that did not pertain to this paper. **That inherited material has been removed**
+so the repository contains only this project's own content. See
+`REMARK-TIER-EVALUATION.md` for the assessment against the econ-ark/REMARK tier
+standard and what becoming a genuine REMARK would require.
 
 ## Viewing the ballpark notebooks
 
@@ -62,6 +55,6 @@ Apache-2.0 (see `LICENSE`).
 
 ## Attribution
 
-Repository and ballpark/exercise content: Nathan Robino (Johns Hopkins
-University). Studied paper: Dupor, Karabarbounis, Kudlyak & Saif Mehkari (2023),
-cited above and in `CITATION.cff`. Template scaffolding: econ-ark/HAFiscal.
+Repository and content: Nathan Robino (Johns Hopkins University). Studied paper:
+Dupor, Karabarbounis, Kudlyak & Saif Mehkari (2023), cited above and in
+`CITATION.cff`.
