@@ -1,37 +1,52 @@
-# This CITATION.cff file was generated with cffinit.
-# Visit https://bit.ly/cffinit to generate yours today!
-
+# CITATION.cff for the Dupor2023-bn course project (ballpark entry).
+#
+# NOTE: This repository is a student project studying the paper cited under
+# `references` below; it is NOT that paper's own replication package. Earlier
+# versions of this file were copied verbatim from econ-ark/HAFiscal and
+# misattributed this repository (to Carroll et al., with HAFiscal's Zenodo
+# DOI). That has been corrected. No DOI or release version is claimed yet.
 cff-version: 1.2.0
-title: >-
-  Welfare and Spending Effects of Consumption Stimulus
-  Policies
+title: "Dupor2023-bn: ballpark study of Dupor et al. (2023)"
 message: >-
-  If you use this software, please cite it using the
-  metadata from this file.
+  If you use this repository, please cite it using these metadata, and cite the
+  studied paper listed under `references`.
 type: software
-version: 1.0.7
 authors:
-  - given-names: Christopher D.
-    family-names: Carroll
-    orcid: 'https://orcid.org/0000-0003-3732-9312'
-  - given-names: Edmund
-    family-names: Crawley
-  - given-names: William
-    family-names: Du
-  - given-names: Ivan
-    family-names: Frankovic
-  - given-names: Hakon
-    family-names: Tretvoll
-repository-code: 'https://github.com/econ-ark/HAFiscal'
-doi: 10.5281/zenodo.17861977
+  - given-names: Nathan
+    family-names: Robino
+    affiliation: Johns Hopkins University
+repository-code: 'https://github.com/nathanrobino/Dupor2023-bn'
+abstract: >-
+  Course project (JHU AS.180.606, Advanced Macroeconomics / Topics) studying
+  Dupor, Karabarbounis, Kudlyak & Saif Mehkari (2023), "Regional Consumption
+  Responses and the Aggregate Fiscal Multiplier." Contains a ballpark entry
+  (literature and model-summary notebooks) and a partial-equilibrium household
+  Bellman-problem exercise. It does not numerically reproduce the paper's
+  quantitative results.
 keywords:
-  - stimulus checks
-  - unemployment insurance extensions
-  - payroll tax cuts
-  - HANK
-  - heterogeneous agent models
-  - marginal propensity to consume
-  - spending multipliers
+  - regional consumption
+  - aggregate fiscal multiplier
+  - heterogeneous agents
+  - incomplete markets
   - fiscal policy
+  - ballpark
   - REMARK
-  - Reproduction
+license: Apache-2.0
+references:
+  - type: article
+    title: "Regional Consumption Responses and the Aggregate Fiscal Multiplier"
+    authors:
+      - given-names: Bill
+        family-names: Dupor
+      - given-names: Marios
+        family-names: Karabarbounis
+      - given-names: Marianna
+        family-names: Kudlyak
+      - given-names: "M."
+        family-names: Saif Mehkari
+    journal: "Review of Economic Studies"
+    volume: 90
+    issue: 6
+    start: 2982
+    end: 3021
+    year: 2023
