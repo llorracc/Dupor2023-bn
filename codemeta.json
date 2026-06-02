@@ -1,66 +1,37 @@
 {
   "@context": "https://raw.githubusercontent.com/codemeta/codemeta/master/codemeta.jsonld",
   "@type": "SoftwareSourceCode",
-  "name": "HAFiscal",
-  "description": "Heterogeneous agent model for fiscal stimulus policy analysis",
-  "version": "1.0.0",
+  "name": "Dupor2023-bn",
+  "description": "Course project (JHU AS.180.606) studying Dupor, Karabarbounis, Kudlyak & Saif Mehkari (2023), 'Regional Consumption Responses and the Aggregate Fiscal Multiplier.' Contains a ballpark entry (literature and model-summary notebooks) and a partial-equilibrium household Bellman-problem exercise. Does not numerically reproduce the paper's results.",
   "keywords": [
+    "regional consumption",
+    "aggregate fiscal multiplier",
     "heterogeneous agents",
+    "incomplete markets",
     "fiscal policy",
-    "HANK",
-    "MPC",
-    "marginal propensity to consume",
-    "computational economics",
-    "dynamic stochastic general equilibrium",
-    "REMARK",
-    "Reproduction"
+    "ballpark",
+    "REMARK"
   ],
   "programmingLanguage": [
     {
       "@type": "ComputerLanguage",
       "name": "Python",
       "version": "3.9+"
-    },
-    {
-      "@type": "ComputerLanguage",
-      "name": "Stata"
     }
   ],
   "runtimePlatform": "Python 3.9+",
-  "codeRepository": "https://github.com/econ-ark/HAFiscal",
+  "codeRepository": "https://github.com/nathanrobino/Dupor2023-bn",
   "license": "https://spdx.org/licenses/Apache-2.0",
   "author": [
     {
       "@type": "Person",
-      "givenName": "Christopher D.",
-      "familyName": "Carroll",
-      "orcid": "https://orcid.org/0000-0003-3732-9312"
-    },
-    {
-      "@type": "Person",
-      "givenName": "Edmund",
-      "familyName": "Crawley"
-    },
-    {
-      "@type": "Person",
-      "givenName": "William",
-      "familyName": "Du"
-    },
-    {
-      "@type": "Person",
-      "givenName": "Ivan",
-      "familyName": "Frankovic"
-    },
-    {
-      "@type": "Person",
-      "givenName": "Hakon",
-      "familyName": "Tretvoll"
+      "givenName": "Nathan",
+      "familyName": "Robino",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "Johns Hopkins University"
+      }
     }
   ],
-  "citation": "https://github.com/econ-ark/HAFiscal/blob/main/CITATION.cff",
-  "relatedLink": [
-    "https://github.com/econ-ark/HAFiscal",
-    "https://github.com/llorracc/HAFiscal-Public"
-  ]
+  "citation": "https://github.com/nathanrobino/Dupor2023-bn/blob/main/CITATION.cff"
 }
-
